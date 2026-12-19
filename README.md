@@ -223,12 +223,122 @@ Exploring AI. Solving real-world problems.
 
 </div>
 
-<h2 align="center">05. Featured Projects</h2>
+
+
+<h2 align="center">05. FEATURED PROJECTS</h2>
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/PROJECT_SHOWCASE-0B1120?style=for-the-badge&labelColor=7C3AED" />
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" width="50%">
 <a href="https://github.com/karank1711/ai-interview">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=ai-interview&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=ai-interview&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/portfolio">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=portfolio&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/irctc-">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=irctc-&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/Blogify">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=Blogify&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<a href="#more-projects">
+<img src="https://img.shields.io/badge/MORE_PROJECTS-2563EB?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<a name="more-projects"></a>
+
+<h2 align="center">MORE PROJECTS</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/EXPLORE_MORE_OF_MY_WORK-0B1120?style=for-the-badge&labelColor=7C3AED" />
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/vois-data-analytics-project">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=vois-data-analytics-project&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/flight-booking">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=flight-booking&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/Guess-the-number-game">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=Guess-the-number-game&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/Virtual-Assistant">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=Virtual-Assistant&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/Netflix-Clone">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=Netflix-Clone&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/Music-Player">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=Music-Player&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/PasteApp">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=PasteApp&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/karank1711/Todo-App">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=Todo-App&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<a href="https://github.com/karank1711?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_GITHUB_REPOSITORIES-7C3AED?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" />
 </a>
 
 </div>
