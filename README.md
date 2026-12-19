@@ -81,23 +81,53 @@ Exploring AI. Solving real-world problems.
 </div>
 ---
 
-<h2 align="center">02. Tech Orbit</h2>
+
+<h2 align="center">02. TECH ORBIT</h2>
 
 <div align="center">
 
-<h3>Programming Languages</h3>
+<img src="https://img.shields.io/badge/MY_TECHNOLOGY_UNIVERSE-0B1120?style=for-the-badge&labelColor=7C3AED" />
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" bgcolor="#0B1120">
+
+<h3>💻 PROGRAMMING LANGUAGES</h3>
 
 <img src="https://skillicons.dev/icons?i=java,js,python,cpp&theme=dark" />
 
-<h3>Frontend & Backend</h3>
+</td>
+</tr>
+
+<tr>
+<td align="center" bgcolor="#0B1120">
+
+<h3>🌐 FRONTEND & BACKEND</h3>
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,bootstrap&theme=dark" />
 
-<h3>Database & Tools</h3>
+</td>
+</tr>
+
+<tr>
+<td align="center" bgcolor="#0B1120">
+
+<h3>🗄️ DATABASE & DEVELOPMENT TOOLS</h3>
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode&theme=dark" />
 
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ALWAYS_LEARNING-2563EB?style=for-the-badge&labelColor=0B1120" />
+
 </div>
+
 
 ---
 
