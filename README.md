@@ -132,31 +132,59 @@ Exploring AI. Solving real-world problems.
 
 ---
 
-<h2 align="center">03. Beyond Coding</h2>
+
+<h2 align="center">03. BEYOND THE CODE</h2>
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/MY_INTERESTS_&_PASSIONS-0B1120?style=for-the-badge&labelColor=7C3AED" />
+
+<br/><br/>
+
 <table>
 <tr>
-<td align="center" width="25%">
-<h2>💡</h2>
-<b>Learning</b>
-<br/>New Technologies
+<td align="center" width="25%" bgcolor="#0B1120">
+<br/>
+<h1>💻</h1>
+<b>BUILDING</b>
+<br/><br/>
+<sub>Creating projects and turning ideas into applications.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/CREATE-2563EB?style=flat-square" />
+<br/><br/>
 </td>
-<td align="center" width="25%">
-<h2>🛠️</h2>
-<b>Building</b>
-<br/>Side Projects
+
+<td align="center" width="25%" bgcolor="#0B1120">
+<br/>
+<h1>📚</h1>
+<b>LEARNING</b>
+<br/><br/>
+<sub>Exploring technologies and continuously improving.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/GROW-7C3AED?style=flat-square" />
+<br/><br/>
 </td>
-<td align="center" width="25%">
-<h2>🧩</h2>
-<b>Problem Solving</b>
-<br/>DSA & Algorithms
+
+<td align="center" width="25%" bgcolor="#0B1120">
+<br/>
+<h1>🧩</h1>
+<b>PROBLEM SOLVING</b>
+<br/><br/>
+<sub>Practicing DSA and sharpening logical thinking.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/THINK-2563EB?style=flat-square" />
+<br/><br/>
 </td>
-<td align="center" width="25%">
-<h2>🚀</h2>
-<b>Innovation</b>
-<br/>AI Experiments
+
+<td align="center" width="25%" bgcolor="#0B1120">
+<br/>
+<h1>🚀</h1>
+<b>INNOVATION</b>
+<br/><br/>
+<sub>Experimenting with AI and new ideas.</sub>
+<br/><br/>
+<img src="https://img.shields.io/badge/EXPLORE-7C3AED?style=flat-square" />
+<br/><br/>
 </td>
 </tr>
 </table>
