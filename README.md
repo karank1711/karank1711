@@ -224,14 +224,13 @@ Exploring AI. Solving real-world problems.
 </div>
 
 
-
 <h2 align="center">05. FEATURED PROJECTS</h2>
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/PROJECT_SHOWCASE-0B1120?style=for-the-badge&labelColor=7C3AED" />
 
-<br/><br/>
+</div>
 
 <table>
 <tr>
@@ -246,7 +245,6 @@ Exploring AI. Solving real-world problems.
 </a>
 </td>
 </tr>
-
 <tr>
 <td align="center" width="50%">
 <a href="https://github.com/karank1711/irctc-">
@@ -261,25 +259,10 @@ Exploring AI. Solving real-world problems.
 </tr>
 </table>
 
+<details>
+<summary><b>🔽 MORE PROJECTS — Explore 8 More</b></summary>
+
 <br/>
-
-<a href="#more-projects">
-<img src="https://img.shields.io/badge/MORE_PROJECTS-2563EB?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<a name="more-projects"></a>
-
-<h2 align="center">MORE PROJECTS</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/EXPLORE_MORE_OF_MY_WORK-0B1120?style=for-the-badge&labelColor=7C3AED" />
-
-<br/><br/>
 
 <table>
 <tr>
@@ -294,7 +277,6 @@ Exploring AI. Solving real-world problems.
 </a>
 </td>
 </tr>
-
 <tr>
 <td align="center" width="50%">
 <a href="https://github.com/karank1711/Guess-the-number-game">
@@ -307,7 +289,6 @@ Exploring AI. Solving real-world problems.
 </a>
 </td>
 </tr>
-
 <tr>
 <td align="center" width="50%">
 <a href="https://github.com/karank1711/Netflix-Clone">
@@ -320,7 +301,6 @@ Exploring AI. Solving real-world problems.
 </a>
 </td>
 </tr>
-
 <tr>
 <td align="center" width="50%">
 <a href="https://github.com/karank1711/PasteApp">
@@ -335,13 +315,7 @@ Exploring AI. Solving real-world problems.
 </tr>
 </table>
 
-<br/>
-
-<a href="https://github.com/karank1711?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_GITHUB_REPOSITORIES-7C3AED?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" />
-</a>
-
-</div>
+</details>
 
 ---
 
