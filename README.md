@@ -35,35 +35,50 @@ Exploring AI. Solving real-world problems.
 
 ---
 
-<h2 align="center">01. What I Build</h2>
+
+<h2 align="center">01. WHAT I BUILD</h2>
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td width="50%" align="center" bgcolor="#0B1120">
+<br/>
+<img src="https://img.shields.io/badge/01-FULL_STACK-2563EB?style=for-the-badge" />
 <h3>🌐 Full Stack Development</h3>
-<p>Responsive web applications using modern frontend and backend technologies.</p>
+<p>Building responsive web applications with modern frontend and backend technologies.</p>
+<br/>
 </td>
-<td align="center" width="50%">
+
+<td width="50%" align="center" bgcolor="#0B1120">
+<br/>
+<img src="https://img.shields.io/badge/02-ARTIFICIAL_INTELLIGENCE-7C3AED?style=for-the-badge" />
 <h3>🤖 AI-Powered Solutions</h3>
-<p>Intelligent applications with AI integration and practical use cases.</p>
+<p>Integrating intelligent features into applications to solve real-world problems.</p>
+<br/>
 </td>
 </tr>
+
 <tr>
-<td align="center" width="50%">
-<h3>⚙️ Backend Engineering</h3>
-<p>APIs, authentication, database integration and server-side systems.</p>
+<td width="50%" align="center" bgcolor="#0B1120">
+<br/>
+<img src="https://img.shields.io/badge/03-BACKEND_ENGINEERING-7C3AED?style=for-the-badge" />
+<h3>⚙️ Backend Development</h3>
+<p>Developing APIs, authentication systems and database-driven applications.</p>
+<br/>
 </td>
-<td align="center" width="50%">
+
+<td width="50%" align="center" bgcolor="#0B1120">
+<br/>
+<img src="https://img.shields.io/badge/04-PROBLEM_SOLVING-2563EB?style=for-the-badge" />
 <h3>🧩 Problem Solving</h3>
-<p>Java, data structures, algorithms and coding challenges.</p>
+<p>Practicing Java, data structures, algorithms and coding challenges.</p>
+<br/>
 </td>
 </tr>
 </table>
 
 </div>
-
 ---
 
 <h2 align="center">02. Tech Orbit</h2>
