@@ -1,22 +1,37 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/karank1711/karank1711/main/assets/hero.gif" width="480" alt="Karan Kumar Developer Animation">
+<img src="https://raw.githubusercontent.com/karank1711/karank1711/main/assets/hero.gif" width="420" alt="Karan Kumar Developer Animation">
+
+<br/>
+
+<img src="https://img.shields.io/badge/HELLO%2C%20I'M-KARAN%20KUMAR-0B1120?style=for-the-badge&labelColor=2563EB" />
 
 <h1>Karan Kumar</h1>
 
 <h3>Full Stack Developer | Java Developer | AI/ML Enthusiast</h3>
 
-<p>Building scalable web applications and intelligent digital experiences.</p>
+<p>
+Building scalable applications.<br/>
+Exploring AI. Solving real-world problems.
+</p>
+
+<br/>
 
 <a href="https://github.com/karank1711">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/karan-kumar-9380b3310/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<a href="https://www.linkedin.com/in/karan-kumar-9380b3310/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK%20%7C%20AI%2FML-172554?style=flat-square&labelColor=7C3AED" />
+
 </div>
+
 
 ---
 
