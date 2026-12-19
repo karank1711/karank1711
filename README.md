@@ -145,9 +145,9 @@
 <div align="center">
 
 <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=karank1711&bg_color=0B1120&color=60A5FA&line=7C3AED&point=A78BFA&area=true&hide_border=true"
+  src="https://raw.githubusercontent.com/karank1711/karank1711/output/github-contribution-grid-snake-dark.svg"
   width="100%"
-  alt="Contribution Activity"
+  alt="GitHub Contribution Snake"
 />
 
 </div>
