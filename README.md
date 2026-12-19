@@ -193,29 +193,35 @@ Exploring AI. Solving real-world problems.
 
 ---
 
-<h2 align="center">04. Developer ID & Dashboard</h2>
+
+<h2 align="center">04. DEVELOPER ID & DASHBOARD</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/DEVELOPER-KARAN%20KUMAR-161B22?style=for-the-badge&labelColor=6C63FF" />
+<img src="https://img.shields.io/badge/DEVELOPER_ID-KARAN_KUMAR-0B1120?style=for-the-badge&labelColor=2563EB" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/ROLE-FULL%20STACK%20DEVELOPER-161B22?style=for-the-badge&labelColor=0A66C2" />
-
-<br/><br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=karank1711&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=karank1711&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karank1711&layout=compact&theme=tokyonight&hide_border=true" />
+<table>
+<tr>
+<td align="center" bgcolor="#0B1120" width="50%">
+<h3>📊 GITHUB STATISTICS</h3>
+<img src="https://github-readme-stats.vercel.app/api?username=karank1711&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="100%" />
+</td>
+<td align="center" bgcolor="#0B1120" width="50%">
+<h3>🔥 CONTRIBUTION STREAK</h3>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=karank1711&theme=tokyonight&hide_border=true" width="100%" />
+</td>
+</tr>
+<tr>
+<td align="center" bgcolor="#0B1120" colspan="2">
+<h3>💻 MOST USED LANGUAGES</h3>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karank1711&layout=compact&theme=tokyonight&hide_border=true" />
+</td>
+</tr>
+</table>
 
 </div>
-
----
 
 <h2 align="center">05. Featured Projects</h2>
 
