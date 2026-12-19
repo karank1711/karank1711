@@ -333,24 +333,36 @@ Exploring AI. Solving real-world problems.
 
 ---
 
-<h2 align="center">07. Let's Connect</h2>
+
+<h2 align="center">07. LET'S CONNECT</h2>
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/LET'S_BUILD_SOMETHING_GREAT-0B1120?style=for-the-badge&labelColor=7C3AED" />
+
+<br/><br/>
+
 <a href="https://github.com/karank1711">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW_ME-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/karan-kumar-9380b3310/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=karank1711&label=PROFILE%20VIEWS&color=6C63FF&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=karank1711&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" />
+
+<br/><br/>
 
 <h3>Thanks for visiting my profile! 👋</h3>
 
-<i>Keep learning. Keep building. Keep growing.</i>
+<i>Keep Learning. Keep Building. Keep Growing.</i>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1120&height=100&section=footer" width="100%" />
 
 </div>
+
