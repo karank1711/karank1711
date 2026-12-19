@@ -1,6 +1,8 @@
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/karank1711/karank1711/main/assets/hero.gif" width="480" alt="Developer Animation">
+<img src="https://raw.githubusercontent.com/karank1711/karank1711/main/assets/hero.gif" width="480" alt="Karan Kumar Developer Animation">
+
 <h1>Karan Kumar</h1>
 
 <h3>Full Stack Developer | Java Developer | AI/ML Enthusiast</h3>
@@ -8,11 +10,10 @@
 <p>Building scalable web applications and intelligent digital experiences.</p>
 
 <a href="https://github.com/karank1711">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/karan-kumar-9380b3310/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -23,22 +24,48 @@
 
 <div align="center">
 
-| Area | Focus |
-|:---:|:---|
-| Web Development | Responsive and scalable web applications |
-| Backend Development | APIs, authentication and database integration |
-| AI & ML | AI-powered applications and intelligent features |
-| Problem Solving | Java, Data Structures and Algorithms |
+<table>
+<tr>
+<td align="center" width="50%">
+<h3>🌐 Full Stack Development</h3>
+<p>Responsive web applications using modern frontend and backend technologies.</p>
+</td>
+<td align="center" width="50%">
+<h3>🤖 AI-Powered Solutions</h3>
+<p>Intelligent applications with AI integration and practical use cases.</p>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<h3>⚙️ Backend Engineering</h3>
+<p>APIs, authentication, database integration and server-side systems.</p>
+</td>
+<td align="center" width="50%">
+<h3>🧩 Problem Solving</h3>
+<p>Java, data structures, algorithms and coding challenges.</p>
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-<h2 align="center">02. Tech Stack</h2>
+<h2 align="center">02. Tech Orbit</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,python,cpp,html,css,bootstrap,react,nodejs,express,mongodb,mysql,git,github,vscode&perline=5" />
+<h3>Programming Languages</h3>
+
+<img src="https://skillicons.dev/icons?i=java,js,python,cpp&theme=dark" />
+
+<h3>Frontend & Backend</h3>
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,bootstrap&theme=dark" />
+
+<h3>Database & Tools</h3>
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode&theme=dark" />
 
 </div>
 
@@ -48,24 +75,52 @@
 
 <div align="center">
 
-| Interest | What I Enjoy |
-|:---:|:---|
-| 💡 Learning | Exploring new technologies |
-| 🛠️ Building | Creating practical projects |
-| 🧩 Problem Solving | Solving coding challenges |
-| 🚀 Innovation | Experimenting with AI-powered ideas |
+<table>
+<tr>
+<td align="center" width="25%">
+<h2>💡</h2>
+<b>Learning</b>
+<br/>New Technologies
+</td>
+<td align="center" width="25%">
+<h2>🛠️</h2>
+<b>Building</b>
+<br/>Side Projects
+</td>
+<td align="center" width="25%">
+<h2>🧩</h2>
+<b>Problem Solving</b>
+<br/>DSA & Algorithms
+</td>
+<td align="center" width="25%">
+<h2>🚀</h2>
+<b>Innovation</b>
+<br/>AI Experiments
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-<h2 align="center">04. GitHub Dashboard</h2>
+<h2 align="center">04. Developer ID & Dashboard</h2>
 
 <div align="center">
+
+<img src="https://img.shields.io/badge/DEVELOPER-KARAN%20KUMAR-161B22?style=for-the-badge&labelColor=6C63FF" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ROLE-FULL%20STACK%20DEVELOPER-161B22?style=for-the-badge&labelColor=0A66C2" />
+
+<br/><br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=karank1711&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=karank1711&theme=tokyonight&hide_border=true" />
+
+<br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karank1711&layout=compact&theme=tokyonight&hide_border=true" />
 
@@ -78,18 +133,22 @@
 <div align="center">
 
 <a href="https://github.com/karank1711/ai-interview">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=ai-interview&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=karank1711&repo=ai-interview&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
 
 ---
 
-<h2 align="center">06. Contribution Activity</h2>
+<h2 align="center">06. Contribution City</h2>
 
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=karank1711&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/karank1711/karank1711/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
 </div>
 
@@ -100,16 +159,16 @@
 <div align="center">
 
 <a href="https://github.com/karank1711">
-  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
 </a>
 
 <a href="https://www.linkedin.com/in/karan-kumar-9380b3310/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=karank1711&label=Profile%20Views&color=0e75b6&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=karank1711&label=PROFILE%20VIEWS&color=6C63FF&style=flat-square" />
 
 <h3>Thanks for visiting my profile! 👋</h3>
 
